@@ -4,7 +4,7 @@ Security wise, react is pretty good though it does have XSS Vulnerabilities acco
 
 React implements a browser-independent DOM system for performance and cross-browser compatibility.  Should work on most browsers except for a few older versions of internet explorer.
 
-
+Creating the code was a little tricky as with learning a new language.  There were a few bumps but after a few tries, I was able to get it work using Sublime.
 
 Articles and sites for security:
 https://medium.com/node-security/the-most-common-xss-vulnerability-in-react-js-applications-2bdffbcc1fa0
