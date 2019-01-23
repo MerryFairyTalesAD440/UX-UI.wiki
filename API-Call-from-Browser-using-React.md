@@ -2,7 +2,7 @@ React JS is a component Javascript development that makes interactive UIs.  It u
 
 Security wise, react is pretty good though it does have XSS Vulnerabilities according to some articles I read.  They do provide some tips on security such as serializing state on the server to be sent to the client.  Also, bad programming practice can lead to security vulnerabilities.
 
-Reach implements a browser-independent DOM system for performance and cross-browser compatibility.  Should work on most browsers except for a few older versions of internet explorer.
+React implements a browser-independent DOM system for performance and cross-browser compatibility.  Should work on most browsers except for a few older versions of internet explorer.
 
 
 
