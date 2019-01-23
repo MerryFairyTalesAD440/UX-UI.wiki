@@ -15,8 +15,10 @@ https://www.altexsoft.com/blog/engineering/the-good-and-the-bad-of-reactjs-and-r
 
 
 Here an example code I created:
-`import React, { Component } from 'react';
 
+
+
+import React, { Component } from 'react';
 
 class App extends Component {
 
@@ -61,7 +63,8 @@ class App extends Component {
     }
 }
 
-export default App;`
+export default App;
+
 
 
 
