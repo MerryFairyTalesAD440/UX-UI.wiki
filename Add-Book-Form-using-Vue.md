@@ -3,3 +3,6 @@ The 'Add Book' functionality consists of two pages. One, index.html imports need
 Vue.JS creates a new Vue instance and creates blank parameters for title, author and errors. The one method called 'processForm' creates a new JSON element for the title authoer (this can be can viewed using Inspect Element). It then connects to an API using axios.post. The api then sends back data acknowledging the connection (this data can be viewed in inspect element. 
 
 After the submit button is clicked a 'Processing' message appears for the user. After the API responds with the data, a 'Book information submitted' message appears for the user. 
+
+See code at link below:
+[https://github.com/MerryFairyTalesAD440/UX-UI/tree/AddBookUsingVue](https://github.com/MerryFairyTalesAD440/UX-UI/tree/AddBookUsingVue)
