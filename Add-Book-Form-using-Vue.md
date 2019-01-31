@@ -1,0 +1,5 @@
+The 'Add Book' functionality consists of two pages. One, index.html imports needed Vue and Axios frameworks via CDN links. A simple form is used that asks the user to enter a book title and author, then to click a submit button. This script is tied to the second file, Vue.JS.
+
+Vue.JS creates a new Vue instance and creates blank parameters for title, author and errors. The one method called 'processForm' creates a new JSON element for the title authoer (this can be can viewed using Inspect Element). It then connects to an API using axios.post. The api then sends back data acknowledging the connection (this data can be viewed in inspect element. 
+
+After the submit button is clicked a 'Processing' message appears for the user. After the API responds with the data, a 'Book information submitted' message appears for the user. 
