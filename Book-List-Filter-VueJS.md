@@ -6,6 +6,8 @@ Used Maria's API with dummy data: https://merry-fairy-tales.azurewebsites.net/ap
 
 Included this component to the main App vue which is rendered on index.html.
 
+One of the main challenges were learning the language.  Once I had a grasp of it, tinkered around on displaying the list using the Vue starter branch.  From there figured out how to use for-loops, calling the API, and filtering the list based on the search text area.
+
 
 
 
