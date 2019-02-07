@@ -8,3 +8,5 @@ The next screenshot displays the file system with the ability to navigate it.
 The next screenshot displays a file to choose.
 ![](https://user-images.githubusercontent.com/20196881/52187474-88a33400-27e2-11e9-9f64-cd195e4c98fb.png)
 The last screenshot displays a "File upload" prompt
+
+The code for the Demo is : https://github.com/MerryFairyTalesAD440/UX-UI/tree/vueDragDrop
