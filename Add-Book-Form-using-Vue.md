@@ -6,3 +6,6 @@ After the submit button is clicked a 'Processing' message appears for the user. 
 
 See code at link below:
 [https://github.com/MerryFairyTalesAD440/UX-UI/tree/AddBookUsingVue](https://github.com/MerryFairyTalesAD440/UX-UI/tree/AddBookUsingVue)
+
+Deployment location on Azure:
+https://nathansprint2.z13.web.core.windows.net/
