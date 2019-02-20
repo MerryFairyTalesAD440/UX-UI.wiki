@@ -1,0 +1,3 @@
+Create an OAuth2 client with Google as an identifier. The login is integrated with Google to use as authentication with my web app. This link below goes through the steps of constructing this type of page.
+
+link: [https://medium.com/@thomashellstrom/use-google-as-login-in-your-web-app-with-oauth2-352f6c7f10e6](https://medium.com/@thomashellstrom/use-google-as-login-in-your-web-app-with-oauth2-352f6c7f10e6)
