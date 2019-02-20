@@ -9,3 +9,6 @@ See code at link below:
 
 Deployment location on Azure:
 https://nathansprint2.z13.web.core.windows.net/
+
+Link to pull request:
+https://github.com/MerryFairyTalesAD440/UX-UI/pull/17
