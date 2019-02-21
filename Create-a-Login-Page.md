@@ -33,4 +33,4 @@ Proceed with signing in and you should get a result of something resembling the 
 
 My Login Page Code link: [https://github.com/MerryFairyTalesAD440/UX-UI/tree/loginpage](https://github.com/MerryFairyTalesAD440/UX-UI/tree/loginpage)
 
-reference link: [https://medium.com/@thomashellstrom/use-google-as-login-in-your-web-app-with-oauth2-352f6c7f10e6](https://medium.com/@thomashellstrom/use-google-as-login-in-your-web-app-with-oauth2-352f6c7f10e6)
+Reference link: [https://medium.com/@thomashellstrom/use-google-as-login-in-your-web-app-with-oauth2-352f6c7f10e6](https://medium.com/@thomashellstrom/use-google-as-login-in-your-web-app-with-oauth2-352f6c7f10e6)
