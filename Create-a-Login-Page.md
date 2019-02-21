@@ -11,7 +11,7 @@ Setup information about your project so that Google can show what types of conse
 
 After you have set up the project you need to create a client id for each app (that the user can login with) that you will have for your project. In my case, it is just going to be a web app. I am also adding localhost as authorized origins so that when I test, it will work. When you deploy you need to add the web app URL. Make sure that the "Authorized Javascript origins"have your website URL on the list or the Google sign in button will not allow you access to its API when you press it.
 
-![Client ID Img](https://imgur.com/d7uSlmJ)
+![Client ID Img](https://i.imgur.com/d7uSlmJ.png)
 
 When I push create I get a client id and secret that will be used in my web app to authenticate back to google.
 
@@ -19,9 +19,9 @@ When I push create I get a client id and secret that will be used in my web app 
 
 Simple code to make a simple login page. The top image shows how to put the Google client id in your code and the bottom image shows some code of how to show simple data like the pulled user's email and profile icon.
 
-![client id placement img](https://imgur.com/VdSZpeH)
+![client id placement img](https://i.imgur.com/VdSZpeH.png)
 
-![sample code img](https://imgur.com/hFUIve6)
+![sample code img](https://i.imgur.com/hFUIve6.png)
 
 Run this webapp and click the google login button, and continue your login at google
 
