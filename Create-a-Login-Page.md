@@ -13,7 +13,7 @@ After you have set up the project you need to create a client id for each app (t
 
 ![Client ID Img](https://i.imgur.com/d7uSlmJ.png)
 
-When I push create I get a client id and secret that will be used in my web app to authenticate back to google.
+When I push create I get a client id and secret that will be used in my web app to authenticate back to google. (Note: This isn't the same client ID that I use in the code later in this wiki page but in your code, you will use the client ID provided to you)
 
 ![id img](https://cdn-images-1.medium.com/max/800/1*MvS8ErH-ggGDFTHeVziSOQ.png)
 
