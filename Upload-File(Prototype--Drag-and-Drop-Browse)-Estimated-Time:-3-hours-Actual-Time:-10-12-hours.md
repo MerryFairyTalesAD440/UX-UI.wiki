@@ -10,3 +10,5 @@ The next screenshot displays a file to choose.
 The last screenshot displays a "File upload" prompt
 
 The code for the Demo is : https://github.com/MerryFairyTalesAD440/UX-UI/tree/vueDragDrop
+
+Also, demo is available at : https://webstorage1box.z5.web.core.windows.net
