@@ -1,0 +1,5 @@
+Currently, All of the internal pages are routed except for:Login => Landing page, and Add Book => Book Page.
+
+The Login component appears to be working, but needs to be routed properly with the session being added to the Book List Page. The initial Login was written in vanilla js, so I created a bug for it to be refactored, but have not received a working version yet. I made a component for Login that appears to be receiving a token, but is currently not routed. The AddBook page is routed from the BookList page, but I'm not sure if the function is actually adding a book. Until then,it is not routed to Book Page. Book Page is however routed from the Book List page through "edit book" button. All other internal components are routed.
+
+[Link to code here](https://github.com/MerryFairyTalesAD440/UX-UI/tree/jeremiahbranch)
