@@ -33,6 +33,6 @@ Proceed with signing in and you should get a result of something resembling the 
 
 My Login Page Code link: [https://github.com/MerryFairyTalesAD440/UX-UI/tree/loginpage](https://github.com/MerryFairyTalesAD440/UX-UI/tree/loginpage)
 
-When testing the login page make sure to disable Adblock and extensions that block javascript because they will stop the Google Oath from working.
+When testing the login page make sure to disable Adblock, enable javascript, and allow cookies because they will stop the Google Oath from working.
 
 Reference link: [https://medium.com/@thomashellstrom/use-google-as-login-in-your-web-app-with-oauth2-352f6c7f10e6](https://medium.com/@thomashellstrom/use-google-as-login-in-your-web-app-with-oauth2-352f6c7f10e6)
